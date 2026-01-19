@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#home" class="logo">Frontend Developer</a>
+
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonial">Testimonial</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#works">Works</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Frontend Developer</h1>
+            <p>Building digital experiences that merge creativity with technology</p>
+            <p class="highlight">Specializing in modern web development</p>
+            <a href="#contact" class="cta-button">Let's Connect</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="./image/pic.jpg" alt="Profile Image" class="profile-img">
+        </div>
+    </section>
+
+    <section id="about-section" class="about-section">
+        <div class="second-profile">
+            <img src="./image/pic.jpg" alt="image" width="250px" height="350px">
+        </div>
+        <div class="About">
+            <h1 class="About-heading">About Me</h1>
+            <p class="About-paragraph">I Am Developer blends expertise with industry know-how to guide your next property development.
+                <br>
+                <br>
+                Software Developer use software development languages and tools to write. edit, maintain, and test
+                computer software. software developers follow the software development lifecycle (SDLC) to plan, design,
+                build, test, and deploy software applications, ranging from websites and mobile applications to web
+                applications and video games. In addition to creating new software, Software Developers improve and
+                maintain the working order of existing software.
+            </p>
+            <button class="about-button" id="about-button"><a href="./Resume/kailas solanki resume.docx" target="_blank" class="about-btn">Download Resume</a></button>
+        </div>
+    </section>
+    
+
+    <!-- Skills Section -->
+    <section id="skills" class="Skills">
+        <h2>Technical Expertise</h2>
+
+        <div class="skills-grid">
+            <div class="skills-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Frontend Development</h3>
+                <p>HTML, CSS, JavaScript, React, Bootstrap, Tailwind</p>
+            </div>
+
+            <div class="skills-card">
+                <i class="fa-solid fa-toolbox"></i>
+                <h3>Tools</h3>
+                <p> VS Code, Git, GitHub</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+<section id="contact" class="contact-section">
+    <h2 class="contact-heading">Contact Me</h2>
+    <p class="contact-subtext">
+        Feel free to reach out for projects, internships, or opportunities.
+    </p>
+
+    <div class="contact-container">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:vishalsolanki.dev@gmail.com">
+                    vishalsolanki.dev@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+919XXXXXXXXX">
+                    +91 9XXXXXXXXX
+                </a>
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Mumbai, India
+            </p>
+
+            <!-- Resume Button -->
+            <a href="./resume/Resume.pdf" download class="about-btn">
+                Download Resume
+            </a>
+
+            <!-- Social Links -->
+            <div class="contact-social">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 CyberDev. All rights reserved.</p>
+
+        <div class="social-links">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
